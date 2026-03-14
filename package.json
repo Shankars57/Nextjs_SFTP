@@ -1,0 +1,41 @@
+{
+  "name": "sftp-web-client",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/next-runner.mjs dev .next-dev",
+    "build": "node scripts/next-runner.mjs build .next-prod",
+    "start": "node scripts/next-runner.mjs start .next-prod",
+    "lint": "eslint . --max-warnings=0",
+    "test": "jest",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "busboy": "1.6.0",
+    "mime-types": "2.1.35",
+    "next": "^15.5.12",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "ssh2-sftp-client": "11.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/busboy": "1.5.4",
+    "@types/jest": "29.5.14",
+    "@types/mime-types": "2.1.4",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "autoprefixer": "10.4.20",
+    "eslint": "9.22.0",
+    "eslint-config-next": "^15.5.12",
+    "jest": "29.7.0",
+    "postcss": "8.5.3",
+    "tailwindcss": "3.4.17",
+    "ts-jest": "29.2.6",
+    "typescript": "5.8.2"
+  }
+}

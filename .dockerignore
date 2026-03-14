@@ -1,0 +1,11 @@
+.next
+.next-dev
+.next-prod
+node_modules
+npm-debug.log*
+coverage
+playwright-report
+test-results
+.git
+.gitignore
+README.md
